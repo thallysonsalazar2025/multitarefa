@@ -1,0 +1,7 @@
+PROBLEMAS COM GERAÇÃO AUTOMÁTICA DE CÓDIGO (GHOST TEXT):
+
+Se o IntelliJ/Android Studio estiver completando linhas inteiras sozinho (texto cinza):
+
+1. Vá em: Settings > Editor > General > Code Completion
+2. Desmarque: "Enable Full Line suggestions" (Machine Learning-Assisted Completion)
+3. Verifique Plugins: Desativar "Full Line Code Completion" ou "GitHub Copilot" se estiverem instalados.
